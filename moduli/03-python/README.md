@@ -72,3 +72,19 @@ Il percorso didattico è articolato in **8 sezioni progressive**, pensate per ac
 # Esempio di esecuzione di uno script
 python3 01-sintassi-e-variabili/script_esempio.py
 ```
+
+---
+
+## Sottosezioni
+
+- [01 sintassi e variabili](./01-sintassi-e-variabili/README.md)
+- [02 operatori e condizioni](./02-operatori-e-condizioni/README.md)
+- [03 cicli e iterazioni](./03-cicli-e-iterazioni/README.md)
+- [04 collezioni](./04-collezioni/README.md)
+- [05 funzioni](./05-funzioni/README.md)
+- [06 programmazione oop](./06-programmazione-oop/README.md)
+- [07 moduli e librerie](./07-moduli-e-librerie/README.md)
+- [08 gestione eccezioni](./08-gestione-eccezioni/README.md)
+- [Codice](./codice/README.md)
+- [Esercitazioni](./esercitazioni/README.md)
+- [Slide](./slide/README.md)
